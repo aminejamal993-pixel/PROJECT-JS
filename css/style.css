@@ -1,55 +1,65 @@
-body {
-  font-family: Arial, sans-serif;
-  margin: 20px;
-  min-height: 100vh;
-  background-color: #f5f6fa;
+/* =========================
+   GESTION DE BIBLIOTHÈQUE
+   UI/UX minimal + clean
+   ========================= */
+
+:root{
+  --card-radius: 14px;
 }
 
-nav a {
-  margin-right: 15px;
-  text-decoration: none;
-  font-weight: bold;
+.card{
+  border-radius: var(--card-radius);
 }
 
-table {
-  width: 100%;
-  border-collapse: collapse;
+.kpi-icon{
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
 }
 
-th, td {
-  border: 1px solid #ccc;
-  padding: 8px;
+.logo-circle{
+  width: 44px; height: 44px;
+  border-radius: 14px;
+  background: #111827;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
 }
 
-button {
-  padding: 5px 10px;
-  margin: 2px;
+.table thead th{
+  white-space: nowrap;
 }
 
-.charts {
+.btn-group .btn{
   display: flex;
-  gap: 30px;
-  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
 }
 
-.sidebar {
-  width: 250px;
-  min-height: 100vh;
-  background-color: #2c3e50;
+.badge{
+  font-weight: 600;
 }
 
-.sidebar a {
-  color: #ecf0f1;
-  text-decoration: none;
-  padding: 12px;
-  display: block;
+#detailsCard{
+  border: 1px solid rgba(0,0,0,.06);
 }
 
-.sidebar a:hover {
-  background-color: #34495e;
-}
-
-.content {
-  flex: 1;
-  padding: 20px;
+/* Print-to-PDF: print only details card */
+@media print{
+  nav, #viewDashboard, #viewCrud, #appAlertHost, #btnBackToList, #btnPrintPdf,
+  #btnLogout{
+    display: none !important;
+  }
+  body{
+    background: #fff !important;
+  }
+  #viewDetails{
+    display: block !important;
+  }
+  #detailsCard{
+    box-shadow: none !important;
+  }
 }

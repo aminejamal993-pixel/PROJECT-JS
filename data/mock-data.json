@@ -1,0 +1,153 @@
+{
+  "categories": [
+    {
+      "id": "cat_rom",
+      "nom": "Roman",
+      "code": "ROM",
+      "description": "Fictions narratives, romans classiques ou contemporains."
+    },
+    {
+      "id": "cat_sci",
+      "nom": "Science",
+      "code": "SCI",
+      "description": "Sciences, vulgarisation, technologie."
+    },
+    {
+      "id": "cat_his",
+      "nom": "Histoire",
+      "code": "HIS",
+      "description": "Histoire, biographies, civilisations."
+    },
+    {
+      "id": "cat_dev",
+      "nom": "Développement personnel",
+      "code": "DEV",
+      "description": "Habitudes, mindset, productivité, bien-être."
+    }
+  ],
+  "auteurs": [
+    {
+      "id": "aut_01",
+      "nomComplet": "Leïla Bennani",
+      "nationalite": "Marocaine",
+      "dateNaissance": "1987-04-12",
+      "bio": "Autrice de romans contemporains et essais courts."
+    },
+    {
+      "id": "aut_02",
+      "nomComplet": "Omar El Fassi",
+      "nationalite": "Marocaine",
+      "dateNaissance": "1979-10-03",
+      "bio": "Passionné d’histoire, il écrit sur les civilisations du Maghreb."
+    },
+    {
+      "id": "aut_03",
+      "nomComplet": "Camille Durand",
+      "nationalite": "Française",
+      "dateNaissance": "1990-01-22",
+      "bio": "Vulgarise des sujets scientifiques et technologiques."
+    }
+  ],
+  "adherents": [
+    {
+      "id": "adh_01",
+      "prenom": "Sara",
+      "nom": "Naji",
+      "email": "sara.naji@mail.com",
+      "telephone": "06 12 34 56 78",
+      "ville": "Casablanca",
+      "dateInscription": "2025-02-10"
+    },
+    {
+      "id": "adh_02",
+      "prenom": "Youssef",
+      "nom": "Amrani",
+      "email": "y.amrani@mail.com",
+      "telephone": "06 98 76 54 32",
+      "ville": "Rabat",
+      "dateInscription": "2025-06-18"
+    },
+    {
+      "id": "adh_03",
+      "prenom": "Imane",
+      "nom": "Zeroual",
+      "email": "imane.z@mail.com",
+      "telephone": "07 11 22 33 44",
+      "ville": "Marrakech",
+      "dateInscription": "2025-09-01"
+    },
+    {
+      "id": "adh_04",
+      "prenom": "Hicham",
+      "nom": "Fakir",
+      "email": "h.fakir@mail.com",
+      "telephone": "06 55 44 33 22",
+      "ville": "Casablanca",
+      "dateInscription": "2025-11-05"
+    }
+  ],
+  "livres": [
+    {
+      "id": "liv_01",
+      "titre": "Les Rues d’Anfa",
+      "isbn": "978-2-1234-0001-1",
+      "auteurId": "aut_01",
+      "categorieId": "cat_rom",
+      "anneePublication": 2021,
+      "stock": 4,
+      "resume": "Un roman urbain sur les rêves et les virages de la vie."
+    },
+    {
+      "id": "liv_02",
+      "titre": "Atlas des Civilisations",
+      "isbn": "978-2-1234-0002-8",
+      "auteurId": "aut_02",
+      "categorieId": "cat_his",
+      "anneePublication": 2018,
+      "stock": 2,
+      "resume": "Un voyage à travers des périodes clés de l’histoire."
+    },
+    {
+      "id": "liv_03",
+      "titre": "Science au Quotidien",
+      "isbn": "978-2-1234-0003-5",
+      "auteurId": "aut_03",
+      "categorieId": "cat_sci",
+      "anneePublication": 2023,
+      "stock": 5,
+      "resume": "Comprendre les concepts scientifiques utiles au quotidien."
+    },
+    {
+      "id": "liv_04",
+      "titre": "Rituels & Habitudes",
+      "isbn": "978-2-1234-0004-2",
+      "auteurId": "aut_03",
+      "categorieId": "cat_dev",
+      "anneePublication": 2020,
+      "stock": 1,
+      "resume": "Construire des routines solides sans se surcharger."
+    }
+  ],
+  "emprunts": [
+    {
+      "id": "emp_01",
+      "livreId": "liv_01",
+      "adherentId": "adh_01",
+      "dateEmprunt": "2025-12-20",
+      "dateRetourPrevue": "2026-01-10",
+      "dateRetourReelle": "",
+      "status": "En cours",
+      "notes": "Premier emprunt."
+    },
+    {
+      "id": "emp_02",
+      "livreId": "liv_02",
+      "adherentId": "adh_02",
+      "dateEmprunt": "2025-11-01",
+      "dateRetourPrevue": "2025-11-20",
+      "dateRetourReelle": "2025-11-18",
+      "status": "Retourné",
+      "notes": ""
+    }
+  ]
+}
